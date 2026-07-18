@@ -1,0 +1,21 @@
+﻿poste,tranche_anciennete,nb_employes
+Analyste,< 1 an,3
+Analyste,1-3 ans,37
+Analyste,3-5 ans,113
+Analyste,5 ans et +,137
+Developpeur,< 1 an,3
+Developpeur,1-3 ans,38
+Developpeur,3-5 ans,134
+Developpeur,5 ans et +,139
+Finance,< 1 an,8
+Finance,1-3 ans,42
+Finance,3-5 ans,133
+Finance,5 ans et +,133
+Manager,< 1 an,5
+Manager,1-3 ans,36
+Manager,3-5 ans,118
+Manager,5 ans et +,116
+RH,< 1 an,5
+RH,1-3 ans,43
+RH,3-5 ans,115
+RH,5 ans et +,142

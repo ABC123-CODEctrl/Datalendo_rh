@@ -1,0 +1,11 @@
+﻿nom_departement,nb_employes_actifs,salaire_moyen,salaire_min,salaire_max
+Finance,123,3113.02,915.0,4935.0
+Direction GÃ©nÃ©rale,107,3085.92,811.0,4980.0
+Service Client,120,3046.28,955.0,4938.0
+Juridique,137,3005.56,875.0,4988.0
+Informatique,136,2951.36,802.0,4999.0
+Ventes,143,2926.64,818.0,4980.0
+Ressources Humaines,146,2884.09,926.0,4982.0
+Data & Analytics,131,2753.31,834.0,4998.0
+OpÃ©rations,127,2711.28,816.0,4931.0
+Marketing,130,2691.44,818.0,4906.0
